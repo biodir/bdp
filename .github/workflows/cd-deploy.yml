@@ -98,7 +98,7 @@ jobs:
       name: ${{ needs.check-trigger.outputs.environment }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Setup flyctl
         uses: superfly/flyctl-actions/setup-flyctl@master
@@ -156,7 +156,7 @@ jobs:
     environment:
       name: ${{ needs.check-trigger.outputs.environment }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Setup flyctl
         uses: superfly/flyctl-actions/setup-flyctl@master
@@ -185,7 +185,7 @@ jobs:
     environment:
       name: ${{ needs.check-trigger.outputs.environment }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Setup flyctl
         uses: superfly/flyctl-actions/setup-flyctl@master
@@ -216,7 +216,7 @@ jobs:
     environment:
       name: ${{ needs.check-trigger.outputs.environment }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Setup flyctl
         uses: superfly/flyctl-actions/setup-flyctl@master
@@ -248,7 +248,7 @@ jobs:
       matrix:
         runtime: [linux-x64, linux-arm64, osx-x64, osx-arm64, win-x64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
